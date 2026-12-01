@@ -1,7 +1,4 @@
-## Условие задания
-[Материалы](./materials/lab-03-bootstrap.pdf)
+# Лабораторная работа № 3. Бутстрап-оценки
 
-## Лабораторная работа
-[Ноутбук](./notebooks/lab-03.ipynb)
-
----
+- [Условие задания](./materials/lab-03-bootstrap.pdf)
+- [Решение в Jupyter Notebook](./notebooks/lab-03.ipynb)

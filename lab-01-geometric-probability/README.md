@@ -1,7 +1,4 @@
-## Условие задания
-[Материалы](./materials/lab-01-task.pdf)
+# Лабораторная работа № 1. Геометрическая вероятность
 
-## Лабораторная работа
-[Ноутбук](./notebooks/lab-01.ipynb)
-
----
+- [Условие задания](./materials/lab-01-task.pdf)
+- [Решение в Jupyter Notebook](./notebooks/lab-01.ipynb)

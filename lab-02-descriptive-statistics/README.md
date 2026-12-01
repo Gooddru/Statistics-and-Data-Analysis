@@ -1,7 +1,4 @@
-## Условие задания
-[Материалы](./materials/lab-02-descriptive-statistics.pdf)
+# Лабораторная работа № 2. Описательная статистика
 
-## Лабораторная работа
-[Ноутбук](./notebooks/lab-02.ipynb)
-
----
+- [Условие задания](./materials/lab-02-descriptive-statistics.pdf)
+- [Решение в Jupyter Notebook](./notebooks/lab-02.ipynb)

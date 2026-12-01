@@ -1,7 +1,4 @@
-## Условие задания
-[Материалы](./materials/lab-04-anova.pdf)
+# Лабораторная работа № 4. Дисперсионный анализ
 
-## Лабораторная работа
-[Ноутбук](./notebooks/lab-04.ipynb)
-
----
+- [Условие задания](./materials/lab-04-anova.pdf)
+- [Решение в Jupyter Notebook](./notebooks/lab-04.ipynb)
